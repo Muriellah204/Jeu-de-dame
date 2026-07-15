@@ -1,0 +1,95 @@
+/* =======================
+   GENERAL
+======================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* =======================
+   SCORE
+======================= */
+#score {
+  margin: 20px;
+  padding: 10px 20px;
+  background: #111;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+  font-size: 18px;
+}
+
+/* =======================
+   BOARD
+======================= */
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  grid-template-rows: repeat(8, 60px);
+  border: 8px solid #3b2f2f;
+  box-shadow: 0 0 25px rgba(0,0,0,0.8);
+}
+
+/* =======================
+   CELLS
+======================= */
+.cell {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* cases blanches */
+.white {
+  background: #e8d5b7;
+}
+
+/* cases noires (style bois sombre) */
+.black {
+  background: #7b4f2c;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+}
+
+/* =======================
+   PIECES
+======================= */
+.piece {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.5);
+}
+
+/* rouge */
+.red {
+  background: radial-gradient(circle at 30% 30%, #ff6b6b, #b30000);
+  border: 2px solid #ffaaaa;
+}
+
+/* bleu */
+.blue {
+  background: radial-gradient(circle at 30% 30%, #6bb6ff, #003a8c);
+  border: 2px solid #aaccff;
+}
+
+/* hover effet */
+.piece:hover {
+  transform: scale(1.1);
+}
+
+/* =======================
+   PIECE SELECTIONNEE
+======================= */
+.piece.selected {
+  outline: 3px solid yellow;
+  transform: scale(1.15);
+  box-shadow: 0 0 15px yellow;
+}
